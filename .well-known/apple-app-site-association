@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "6UZQ4RMGNK.com.m1nt.morpheus.morpheusApp",
+        "paths": ["*"]
+      }
+    ]
+  }
+}
